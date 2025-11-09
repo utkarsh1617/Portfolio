@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkarsh Dubey | Data Science & Analytics Portfolio</title>
+    <style>
+        :root{--color-dark:#333;--color-light:#F8F8F8;--color-maroon:#800000;--color-brown:#A52A2A;--color-text:#333;--color-highlight:#A52A2A;--header-height:65px}
+        body{font-family:'Arial',sans-serif;margin:0;padding-top:var(--header-height);background-color:var(--color-light);color:var(--color-text);line-height:1.6}
+        a{color:var(--color-maroon);text-decoration:none}
+        a:hover{color:var(--color-brown)}
+        header{position:fixed;top:0;left:0;width:100%;height:var(--header-height);background:var(--color-dark);color:var(--color-light);z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,.2)}
+        header .container{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:auto;padding:0 20px;height:100%}
+        header h1{margin:0;font-size:1.5em;color:var(--color-light)}
+        nav a{color:var(--color-light);padding:0 10px;font-weight:bold;transition:color .2s}
+        nav a:hover{color:var(--color-maroon)}
+        .container{max-width:900px;margin:auto;padding:20px}
+        .mini-chatbot-promo{position:fixed;bottom:100px;right:20px;background-color:var(--color-maroon);color:white;padding:8px 12px;border-radius:6px;box-shadow:0 4px 8px rgba(0,0,0,.3);z-index:1001;cursor:pointer;font-weight:bold;font-size:.8em;text-align:center;width:150px;pointer-events:none;opacity:.9}
+        section{margin-bottom:40px;padding-top:20px}
+        h2{color:var(--color-dark);border-bottom:2px solid var(--color-maroon);padding-bottom:5px;margin-bottom:20px;font-size:1.8em}
+        h4{color:var(--color-maroon);margin-top:0;font-size:1.2em}
+        .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+        .project-card{background:#fff;padding:20px;border:1px solid #ddd;border-radius:4px;box-shadow:2px 2px 5px rgba(0,0,0,.1)}
+        .skills-list{list-style:none;padding:0;display:flex;flex-wrap:wrap}
+        .skills-list li{background:var(--color-dark);color:var(--color-light);padding:6px 12px;margin:5px;border-radius:3px;font-size:.9em}
+        footer{text-align:center;padding:20px 0;margin-top:40px;border-top:1px solid #ccc;font-size:.9em;color:var(--color-dark)}
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Utkarsh Dubey</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="https://www.linkedin.com/in/utkarshdubey0302/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/utkarsh1617" target="_blank">GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2 class="section-title">Data Science &amp; Analytics | Quantifying Business Value with Predictive Modeling</h2>
+            
+            <p style="font-size: 1.1em; max-width: 800px; margin: 20px auto 30px;">
+                <b>RESULTS-DRIVEN DATA ANALYST &amp; STRATEGIST:</b> IIT-M Master Data Science candidate (2025) with a proven ability to translate complex data into actionable, high-impact business strategies. Expert in quantitative analysis and process optimization, translating complex operational data into actionable strategies that delivered a measurable <b>15% reduction in process inefficiency</b> by identifying and resolving key bottlenecks.
+            </p>
+            
+        </section>
+
+        <section id="skills">
+            <h2>Technical Toolkit</h2>
+            <ul class="skills-list">
+                <li>Python (Pandas, Numpy)</li>
+                <li>SQL (ETL, Querying)</li>
+                <li>Machine Learning (XGBoost, Scikit-learn)</li>
+                <li>Deep Learning (LSTM, TensorFlow/Keras)</li>
+                <li>BI / Visualization (Power BI, Streamlit)</li>
+                <li>Time-Series Forecasting</li>
+                <li>Feature Engineering</li>
+                <li>Operational Analytics</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Data Projects</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <h4>PhonePe Transaction Insights</h4>
+                    <p><b>Domain:</b> Financial Analytics, ETL, BI Dashboarding.</p>
+                    <p><b>Impact:</b> Engineered a robust ETL pipeline (SQL/Python) and dynamic Streamlit dashboard, creating a single source of truth for reliable business performance analysis.</p>
+                    <p><b>Skills:</b> SQL (ETL), Python (Pandas), Streamlit, Plotly.</p>
+                    <a href="https://github.com/utkarsh1617/PhonPetxnAnalysis" target="_blank">View GitHub Repo ?</a>
+                </div>
+
+                <div class="project-card">
+                    <h4>PowerPulse: Energy Usage Forecast</h4>
+                    <p><b>Domain:</b> Energy &amp; Utilities, Predictive Modeling.</p>
+                    <p><b>Impact:</b> Developed a highly accurate ML model (<b>XGBoost</b>) for minute-by-minute forecasting, achieving $\text{R}^{2} &gt; 0.99$ and enabling real-time anomaly detection.</p>
+                    <p><b>Skills:</b> XGBoost, Feature Engineering, Time-Series.</p>
+                    <a href="https://github.com/utkarsh1617/PowerPulse-Household-Energy-Usage-Forecast" target="_blank">View GitHub Repo ?</a>
+                </div>
+                
+                <div class="project-card">
+                    <h4>Ola Ride Insights Dashboard</h4>
+                    <p><b>Domain:</b> Mobility, Operational Analytics.</p>
+                    <p><b>Impact:</b> Analyzed ride-sharing data to identify over <b>15,900 incomplete rides</b> due to 'Vehicle Breakdown,' providing data-driven recommendations to management to enhance service reliability.</p>
+                    <p><b>Skills:</b> Power BI, Operational Analytics, SQL, Python (Pandas).</p>
+                    <a href="https://github.com/utkarsh1617/Ola-ride-insights" target="_blank">View GitHub Repo ?</a>
+                </div>
+
+                <div class="project-card">
+                    <h4>Netflix Content Segmentation</h4>
+                    <p><b>Domain:</b> Entertainment, Unsupervised ML.</p>
+                    <p><b>Impact:</b> Segmented 7,700+ titles using <b>K-Means Clustering</b> (Scikit-learn) to directly inform the recommendation algorithm and identify niche content gaps.</p>
+                    <p><b>Skills:</b> K-Means, Scikit-learn, PCA/t-SNE, Feature Engineering.</p>
+                    <a href="https://github.com/utkarsh1617/Netflix-Movies-and-TV-Shows-Clustering" target="_blank">View GitHub Repo ?</a>
+                </div>
+
+                <div class="project-card">
+                    <h4>Tesla Stock Price Prediction</h4>
+                    <p><b>Domain:</b> Financial Services, Deep Learning (DL).</p>
+                    <p><b>Impact:</b> Built and compared <b>SimpleRNN and LSTM models</b> (TensorFlow/Keras) to forecast short-term stock price movement, supporting algorithmic trading strategies and risk management.</p>
+                    <p><b>Skills:</b> LSTM, TensorFlow/Keras, Time-Series Forecasting.</p>
+                    <a href="https://github.com/utkarsh1617/TeslaStockPricePredictiom" target="_blank">View GitHub Repo ?</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <div class="project-card">
+                <h4>Data &amp; Strategy Analyst (R&amp;D) | Sensation Systems</h4>
+                <p>May 2024 - March 2025 | Noida, India</p>
+                <ul>
+                    <li>Led R&amp;D initiatives centered on implementing data-driven strategies for optimizing manufacturing processes and strategic cost efficiency.</li>
+                    <li>Delivered clear, data-driven insights resulting in a measurable business outcome, contributing to a <b>15% reduction in process inefficiency</b> and increased production output.</li>
+                    <li>Engaged cross-functionally to ensure alignment of new designs and processes with operational and quality targets.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education &amp; Certifications</h2>
+            <div class="project-card">
+                <h4>IIT-M Advanced Programming Professional &amp; Master Data Science</h4>
+                <p>GUVI HCL (In collaboration with IIT Madras Pravartak Technologies Foundation) | Complete: October 2025</p>
+            </div>
+            <div class="project-card">
+                <h4>Bachelor of Technology (B.Tech) in Electronics and Communication Engineering (ECE)</h4>
+                <p>ABES Engineering College, Ghaziabad | Graduated: July 2024</p>
+            </div>
+        </section>
+
+    </div> 
+
+    <div class="mini-chatbot-promo">
+        AI Assistant Live: Ask about <b>education, career, or professional knowledge!</b>
+    </div>
+
+    <footer>
+        <p>Connect: <a href="https://www.linkedin.com/in/utkarshdubey0302/" target="_blank">LinkedIn</a> | <a href="https://github.com/utkarsh1617" target="_blank">GitHub</a> | Email: utkarshdubey0302@gmail.com</p>
+    </footer>
+
+    <script> window.chtlConfig = { chatbotId: "5569315579" } </script>
+    <script async data-id="5569315579" id="chtl-script" type="text/javascript" src="https://chatling.ai/js/embed.js"></script>
+
+</body>
+</html>
